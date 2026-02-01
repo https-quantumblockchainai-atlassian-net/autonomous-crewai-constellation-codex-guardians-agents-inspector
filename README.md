@@ -3,6 +3,7 @@
 The MCP inspector is a developer tool for testing and debugging MCP servers.
 
 ![MCP Inspector Screenshot](https://raw.githubusercontent.com/modelcontextprotocol/inspector/main/mcp-inspector.png)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fautonomous-crewai-constellation-codex-guardians-agents-inspector.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fautonomous-crewai-constellation-codex-guardians-agents-inspector?ref=badge_shield)
 
 ## Architecture Overview
 
@@ -459,3 +460,6 @@ npx @modelcontextprotocol/inspector --cli https://my-mcp-server.example.com --me
 ## License
 
 This project is licensed under the MIT License—see the [LICENSE](LICENSE) file for details.
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fautonomous-crewai-constellation-codex-guardians-agents-inspector.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fautonomous-crewai-constellation-codex-guardians-agents-inspector?ref=badge_large)
